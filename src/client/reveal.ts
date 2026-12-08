@@ -191,8 +191,6 @@ export function registerReveal(Alpine: AlpineLike) {
 
         if (shouldReduceMotion) {
           applyKeyframe(element, to);
-        } else if (resolved.trigger === "leave") {
-          applyKeyframe(element, to);
         }
 
         this.enter = () => {

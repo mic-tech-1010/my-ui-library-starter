@@ -213,6 +213,6 @@ export type {
   RevealKeyframe,
   RevealReducedMotion,
   RevealTrigger,
-} from "./reveal-types";
+} from "../utils/reveal-types";
 
-export { revealAnimationNames } from "./reveal-types";
+export { revealAnimationNames } from "../utils/reveal-types";
