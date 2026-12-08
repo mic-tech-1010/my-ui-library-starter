@@ -1,0 +1,32 @@
+{
+  "name": "elysia-starter",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:js": "bun build ./src/client/index.ts --outdir ./public/js --target browser --minify",
+    "build:css": "bunx @tailwindcss/cli -i ./src/styles/styles.css -o ./public/css/styles.css --minify",
+    "build": "bun run build:js && bun run build:css",
+    "watch:js": "bun build ./src/client/index.ts --outdir ./public/js --target browser --watch",
+    "watch:css": "bunx @tailwindcss/cli -i ./src/styles/styles.css -o ./public/css/styles.css --watch",
+    "dev": "concurrently -k -n JS,CSS,SERVER \"bun run watch:js\" \"bun run watch:css\" \"bun --watch src/index.ts\""
+  },
+  "dependencies": {
+    "@alpinejs/collapse": "^3.17.6",
+    "@alpinejs/focus": "^3.17.5",
+    "@alpinejs/intersect": "^3.17.6",
+    "@elysia/html": "^1.4.1",
+    "@elysia/static": "^1.4.12",
+    "@kitajs/ts-html-plugin": "^4.1.4",
+    "@types/alpinejs__collapse": "^3.13.4",
+    "@types/alpinejs__focus": "^3.13.4",
+    "@types/alpinejs__intersect": "^3.13.4",
+    "alpinejs": "^3.17.5",
+    "elysia": "latest",
+    "htmx.org": "^2.0.11"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.18",
+    "bun-types": "latest",
+    "concurrently": "^9.2.1"
+  }
+}
